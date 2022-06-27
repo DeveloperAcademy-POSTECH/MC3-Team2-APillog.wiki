@@ -1,1 +1,1 @@
-# 🎙 [데일리 스크럼, 회의록](https://sm-amoled.notion.site/MC3-0951c8aa78f446f081563e5352ac032c)
+🎙 [데일리 스크럼, 회의록](https://sm-amoled.notion.site/MC3-0951c8aa78f446f081563e5352ac032c)
