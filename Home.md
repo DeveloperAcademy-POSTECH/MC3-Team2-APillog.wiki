@@ -1,1 +1,1 @@
-Welcome to the MC3-Team2-dodohanteam wiki!
+Welcome to the MC3-Team2-VarCode wiki!
