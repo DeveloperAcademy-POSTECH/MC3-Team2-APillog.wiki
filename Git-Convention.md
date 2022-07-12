@@ -1,4 +1,4 @@
-# Git convention
+
 ## Branch 생성 규칙
 * [작업태그]/기능  
 ex) [FEAT]/메인화면 구현
