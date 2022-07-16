@@ -4,10 +4,10 @@
 * `main`은 출시를 위한 브랜치이다. main에서는 배포 버전만을 다룬다. `main`에는 `Develop`, `Hotfix`만 머지할 수 있다.
 * `Develop`은 다음 출시 버전을 개발하는 브랜치이다. 일반적인 작업은 `Develop`에서 `Feature`브랜치를 만들어 개발한다.
 * `Hotfix`는 `main`의 배포 버전에 문제가 있을 경우 급한 수정을 위해 사용한다.
-* `Feature`는 새로운 기능 개발 및 버그 수정이 필요할 때마다 `Develop` 브랜치로부터 분기한다. 브랜치명은 `{작업영역}/{이슈번호}-{기능}` 규칙을 따른다.
+* `Feature`는 새로운 기능 개발 및 버그 수정이 필요할 때마다 `Develop` 브랜치로부터 분기한다. 브랜치명은 `{작업영역}/{기능}` 규칙을 따른다.
 * 사용한 `Feature`브랜치는 머지 후 리모트에서 삭제한다.
-- ex) MainView/13-DatePicker
-- ex) CoreData/22-AddDummyData
+- ex) MainView/DatePicker
+- ex) CoreData/AddDummyData
 
 ## Issue 생성 규칙
 * 이슈 템플릿을 사용하여 작성한다.
